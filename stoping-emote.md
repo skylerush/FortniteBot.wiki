@@ -1,2 +1,2 @@
-basically,
+basically,                                                                                                              
 just type !stop
