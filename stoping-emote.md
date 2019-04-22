@@ -1,0 +1,2 @@
+basically,
+just type !stop
